@@ -1,0 +1,58 @@
+{
+  "expo": {
+    "name": "ФФККР Events",
+    "slug": "ffkkr-events",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1e3ad6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ru.ffkkr.events",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Камера используется для сканирования QR-кодов событий.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "ru.ffkkr.events",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1e3ad6"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Камера используется для сканирования QR-кодов событий."
+        }
+      ],
+      "expo-web-browser",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5ebcf9df-7b9b-4e2e-961e-5be8974d7dea"
+      }
+    },
+    "owner": "websensei6"
+  }
+}
